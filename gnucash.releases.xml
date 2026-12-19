@@ -1,7 +1,8 @@
-<release version="5.17" date="2026-09-27">
+<release version="5.18" date="2026-12-20">
     <description>
       <ul>
-	<li>2026-09-26 - Update to upstream 5.17 (John Ralls)</li>
+	<li>2026-12-19 - Update to upstream 5.18 (John Ralls)</li>
+	<li>2026-10-08 - Copy new file reject-woff-conf. (John Ralls)</li>
       </ul>
     </description>
 </release>
