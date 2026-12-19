@@ -8,8 +8,12 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://github.com/libofx/libofx/archive/refs/tags/0.10.5.tar.gz",
-            "sha256": "ad92bb22c03c7268ec67c0f54805dc3cc9ce7b04b2dc54b9270e4a4a59aace18"
+            "url": "https://github.com/libofx/libofx/releases/download/0.10.9/libofx-0.10.9.tar.gz",
+            "sha256": "1ca89ff7d681c9edad312172ac464231a8de686e653213612f9417492cef0d37"
+        },
+        {
+            "type": "patch",
+            "path": "../patches/libofx-0.10.5-use-cxx20-allocate.patch"
         }
     ],
     "modules": [

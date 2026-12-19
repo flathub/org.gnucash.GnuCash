@@ -1,7 +1,7 @@
 {
   "app-id": "org.gnucash.GnuCash",
   "runtime": "org.gnome.Platform",
-  "runtime-version": "50",
+  "runtime-version": "51",
   "sdk": "org.gnome.Sdk",
   "command": "gnucash",
   "copy-icon": true,
@@ -44,11 +44,23 @@
     "modules/swig.json",
     "./gnucash-extra-modules.json",
     {
+	"name": "fontconfig-reject-woff",
+	"buildsystem": "simple",
+	"build-commands": [
+	    "install -Dm644 reject-woff.conf /app/etc/fonts/local.conf"
+	],
+	"sources": [
+	    {
+		"type": "file",
+		"path": "reject-woff.conf"
+	    }
+	]
+    },
+    {
         "name": "gnucash",
         "buildsystem": "cmake-ninja",
         "config-opts": [
-            "-DBOOST_ROOT=/app",
-	    "-DGNUCASH_BUILD_ID='Flathub 5.17'"
+            "-DBOOST_ROOT=/app"
         ],
         "cleanup": [
             "/share/info",

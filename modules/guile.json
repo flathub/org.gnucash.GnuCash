@@ -3,12 +3,14 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://ftp.gnu.org/gnu/guile/guile-2.2.3.tar.xz",
-            "sha256": "8353a8849cd7aa77be66af04bd6bf7a6207440d2f8722e46672232bb9f0a4086"
+            "url": "https://ftp.gnu.org/gnu/guile/guile-3.0.12.tar.xz",
+            "sha256": "3054cf7d383eb94c3e197e0cfb1389c3da07d2259a918a4166eb257badba5359"
         },
         {
             "type": "patch",
-            "path": "../patches/0001-Never-recompile.patch"
+            "paths": [
+		"../patches/0001-Never-recompile.patch"
+		]
         }
     ],
     "modules": [
